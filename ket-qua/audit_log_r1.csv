@@ -1,0 +1,19 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f15,p12,Car,Thang,Duc,2,E2,nang,co,T,[R-N01-E2] Day hop lech ground_z +0.370m (gz=-1.366m); da ha z=-0.2437->-0.6137.
+1,L1,s01f25,p15,Car,Thang,Duc,2,E1,nang,co,T,"[R-N01-E1] Hop thua/lech cum diem (chi 4 diem trong hop, nhieu nhieu z<=5.15m); da xoa."
+1,L1,s02f07,p20,Car,Thang,Duc,2,E3,chinh,co,T,[R-N01-E3] Kich thuoc Car l=3.150m < nguong toi thieu 3.230m; da sua l=3.1500->3.8000.
+1,L1,s01f05,p4,Car,Thang,Hung,3,E2,chinh,co,K1,"[R-N01-DAY] K1 over-edited z to -0.5498 (ground_z=-1.7328, bottom=-1.2498, |diff|=0.4830m > 0.30m); restored z=-0.9100"
+1,L1,s02f07,p23,Car,Thang,Hung,3,E8,nhe,co,T,"[R-N01-OCC] partial occlusion (points_in_box=80, occluded=0); set occluded=1"
+1,L1,s02f07,p25,Car,Thang,Hung,3,E2,chinh,co,T,"[R-N01-DAY] ground_z=-0.7105, bottom=-0.3641, |diff|=0.3464m > 0.30m; fixed z=0.3908 -> 0.0444"
+1,L2,s02f50,p13,Pedestrian,Duc,Hung,2,E2,chinh,co,T,"[R-N01-DAY] ground_z=-1.8881, bottom=-1.5328, |diff|=0.3553m > 0.30m; fixed z=-0.6686 -> -1.0239"
+1,L2,s03f22,p12,Car,Duc,Hung,2,E6,nang,co,T,[R-N01-PTS] points_in_box=3 < 5 (ghost box); deleted
+1,L2,s03f22,p13,Car,Duc,Hung,2,E3,chinh,co,T,[R-N01-SIZE] l=3.0915m < min_bound=3.2300m (Car); fixed l=3.0915 -> 3.8000
+1,L2,s02f35,p5,Car,Duc,Thang,3,E1,chinh,co,K1,"[R-N01-01] K1 xoay lech 37.2 deg (2.2605 rad), da khoi phuc yaw=1.6105 rad"
+1,L2,s03f09,p12,Car,Duc,Thang,3,E2,chinh,co,T,"[R-N01-02] Day hop chim -0.350m (ground_z=-1.755m), da chinh z=-1.0241m"
+1,L2,s03f22,p10,Car,Duc,Thang,3,E4,chinh,co,T,"[R-N01-03] Nham lop Truck->Car (l=4.97m<=5.6m, h=1.86m<=2.4m)"
+1,L3,s04f28,p4,Car,Hung,Thang,2,E1,chinh,co,T,"[R-N01-01] Yaw lech 46.8 deg (5.5293 vs lan ~4.7124 rad), da xoay ve 4.7124 rad"
+1,L3,s05f08,p11,Car,Hung,Thang,2,E2,chinh,co,T,"[R-N01-02] Day hop lech mat duong -1.368m (ground_z=0.311m), da chinh z=1.0625m"
+1,L3,s05f08,p25,Car,Hung,Thang,2,E6,chinh,co,T,"[R-N01-04] Hop ma chi co 4 diem LiDAR (<5 diem), da xoa"
+1,L3,s04f10,p5,Car,Hung,Duc,3,E3,chinh,co,K1,[R-N01-E3] K1 sua qua tay w=1.4000m < nguong Car 1.445m; khoi phuc w=1.7720m.
+1,L3,s04f45,p3,Car,Hung,Duc,3,E7,nhe,co,T,"[R-N01-E7] Nhan bi che khuat chua bat (occluded=0->1, y=-25.96m, 125 diem)."
+1,L3,s05f25,p26,Car,Hung,Duc,3,E6,nang,co,T,"[R-N01-E6] Hop ao it diem (chi 4 diem < 5, tai x=36.18, y=-19.26); da xoa."

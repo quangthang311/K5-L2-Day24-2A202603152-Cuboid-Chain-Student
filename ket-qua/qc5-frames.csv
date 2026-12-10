@@ -1,0 +1,19 @@
+﻿lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s01f05,SCAN-L1-s01f05,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L1,s01f15,SCAN-L1-s01f15,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L1,s01f25,SCAN-L1-s01f25,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L1,s01f40,SCAN-L1-s01f40,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L1,s02f07,SCAN-L1-s02f07,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L1,s02f20,SCAN-L1-s02f20,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L2,s02f35,SCAN-L2-s02f35,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L2,s02f50,SCAN-L2-s02f50,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L2,s03f09,SCAN-L2-s03f09,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L2,s03f22,SCAN-L2-s03f22,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L2,s03f38,SCAN-L2-s03f38,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L2,s03f52,SCAN-L2-s03f52,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L3,s04f10,SCAN-L3-s04f10,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L3,s04f28,SCAN-L3-s04f28,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L3,s04f45,SCAN-L3-s04f45,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L3,s05f08,SCAN-L3-s05f08,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L3,s05f25,SCAN-L3-s05f25,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5
+L3,s05f40,SCAN-L3-s05f40,da_quet,,,,khong,R-N145-02,"Đối chiếu 5/5 cụm Data-VF (65716 điểm LiDAR) ≤ 50 m: khớp đủ, 0 vật thiếu",Thang,Thang,đạt kiểm tra E5

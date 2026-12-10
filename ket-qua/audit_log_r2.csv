@@ -1,0 +1,5 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f05,p4,Car,Thang,Hung,2,E3,chinh,co,T,"[R-N01-03] Auto-check Don A; dimensions (3.572, 1.7, 1.4) clamped to (3.61, 1.7, 1.4)",co
+2,L3,s04f10,p1,Car,Hung,Duc,2,E1,chinh,co,T,"[R-N01-01] Restored scripted yaw injection from prior saved pre-injection value 1.5725 (was 2.1834)",khong
+2,L2,s03f52,p8,Car,Duc,Thang,2,E3,chinh,co,T,"[R-N01-03] Kich thuoc Car w=1.5960m < nguong Don A 1.6150m (-5%); da sua w=1.7000m",co
+2,L3,s05f40,p12,Cyclist,Hung,Thang,3,E6,chinh,co,T,"Review da doi chieu camera cam01/cam06; cuboid 1.92x0.64x1.76m chieu len bui cay, khong thay cyclist.",khong
