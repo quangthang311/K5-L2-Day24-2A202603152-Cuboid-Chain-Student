@@ -1,6 +1,6 @@
 # TEAM · Day 24
 
-- Mã nhóm: 2A20260315 (K5-L2-DAY24-N01-CuboidChain)
+- Mã nhóm: 2A202603152 (K5-L2-DAY24-N01-CuboidChain)
 - Lớp: K5-L2
 
 | Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 |
